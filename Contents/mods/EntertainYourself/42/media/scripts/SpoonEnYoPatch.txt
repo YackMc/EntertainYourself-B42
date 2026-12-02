@@ -1,0 +1,58 @@
+module Base
+{
+    /*@soft-override*/
+    item Dice
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+    item DiceTwo
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+    item DiceThree
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+    item DiceFour
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+    item DiceFive
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+    item DiceSix
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	NewDice,
+        WorldStaticModel = Dice,
+    }
+
+}

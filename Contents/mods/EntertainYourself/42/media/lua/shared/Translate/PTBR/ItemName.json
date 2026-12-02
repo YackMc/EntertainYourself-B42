@@ -1,0 +1,19 @@
+{
+    "SpoonEnYo.BanjoPick": "Palheta de Banjo",
+    "SpoonEnYo.BanjoBroken": "Banjo Quebrado",
+    "Base.Dice": "Dado (Rolou 1)",
+    "Base.DiceTwo": "Dado (Rolou 2)",
+    "Base.DiceThree": "Dado (Rolou 3)",
+    "Base.DiceFour": "Dado (Rolou 4)",
+    "Base.DiceFive": "Dado (Rolou 5)",
+    "Base.DiceSix": "Dado (Rolou 6)",
+    "Base.PlasticCup": "Copo de Plástico",
+    "Base.Magazine": "Revista",
+    "Base.Newspaper": "Jornal",
+    "Base.MagazineCrossword1": "Revista VOGUE",
+    "Base.MagazineCrossword2": "Revista VEJA",
+    "Base.MagazineCrossword3": "Revista ESPAÇO & GEOGRAFIA",
+    "Base.MagazineWordsearch1": "Revista PLACAR",
+    "Base.MagazineWordsearch2": "Revista CARAS",
+    "Base.MagazineWordsearch3": "Revista ARMAS FAMOSAS"
+}

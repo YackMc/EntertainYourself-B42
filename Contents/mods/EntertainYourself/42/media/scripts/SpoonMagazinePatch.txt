@@ -1,0 +1,207 @@
+module Base
+{
+    /*@soft-override*/
+    item Magazine
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-10,
+        UnhappyChange	=	-25,
+        BoredomChange	=	-30,
+        Icon	=	Magazine,
+        ReplaceOnUse = Base.MagazineOld,
+        StaticModel = Magazine,
+        WorldStaticModel = MagazineGround,
+    }
+
+    item MagazineOld
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.2,
+        ItemType = base:normal,
+        Icon	=	Magazine,
+        StaticModel = Magazine,
+        WorldStaticModel = MagazineGround,
+    }
+
+    /*@soft-override*/
+    item TVMagazine
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-25,
+        UnhappyChange	=	-25,
+        Icon	=	Magazine,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-50,
+        StaticModel = Magazine,
+        WorldStaticModel = TVMagazineGround,
+    }
+
+    /*@soft-override*/
+    item HottieZ
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-50,
+        UnhappyChange	=	-30,
+        Icon	=	MagazineNudie1,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-75,
+        StaticModel = Magazine,
+        WorldStaticModel = MagazineOpenGround,
+    }
+
+    /*@soft-override*/
+    item Newspaper
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.1,
+        ItemType = base:literature,
+        StressChange	=	-20,
+        UnhappyChange	=	-30,
+        BoredomChange	=	-60,
+        Icon	=	Newspaper,
+        ReplaceOnUse = Base.NewspaperOld,
+        StaticModel = Newspaper,
+        WorldStaticModel = Newspaper_Ground,
+    }
+
+    item NewspaperOld
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	Newspaper,
+        StaticModel = Newspaper,
+        WorldStaticModel = Newspaper_Ground,
+    }
+
+    /*@soft-override*/
+    item ComicBook
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.1,
+        ItemType = base:literature,
+        Icon	=	ComicBook,
+        ReplaceOnUse = Base.Magazine,
+        UnhappyChange	=	-60,
+        StressChange	=	-30,
+        BoredomChange	=	-60,
+        StaticModel = Magazine,
+        WorldStaticModel = MagazineOpenGround,
+    }
+
+    /*@soft-override*/
+    item MagazineCrossword1
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineCrossword1,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineCrossword1_Ground,
+    }
+
+    /*@soft-override*/
+    item MagazineCrossword2
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineCrossword2,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineCrossword2_Ground,
+    }
+
+    /*@soft-override*/
+    item MagazineCrossword3
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineCrossword3,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineCrossword3_Ground,
+    }
+
+    /*@soft-override*/
+    item MagazineWordsearch1
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineWordsearch1,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineWordSearch1_Ground,
+    }
+
+    /*@soft-override*/
+    item MagazineWordsearch2
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineWordsearch2,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineWordSearch2_Ground,
+    }
+
+    /*@soft-override*/
+    item MagazineWordsearch3
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.2,
+        ItemType = base:literature,
+        StressChange	=	-15,
+        UnhappyChange	=	-40,
+        Icon	=	MagazineWordsearch3,
+        ReplaceOnUse = Base.Magazine,
+        BoredomChange	=	-40,
+        WorldStaticModel = MagazineWordSearch3_Ground,
+    }
+
+    /*@soft-override*/
+    item Book
+    {
+        DisplayCategory = Literature,
+        Weight	=	0.5,
+        ItemType = base:literature,
+        UnhappyChange	=	-60,
+        StressChange	=	-60,
+        BoredomChange	=	-60,
+        Icon	=	Book,
+        ReplaceOnUse = Base.BookOld,
+        StaticModel = Book,
+        WorldStaticModel = BookClosedGround,
+    }
+
+    item BookOld
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.5,
+        ItemType = base:normal,
+        Icon	=	Book,
+        StaticModel = Book,
+        WorldStaticModel = BookClosedGround,
+    }
+
+}

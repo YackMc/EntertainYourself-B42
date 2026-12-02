@@ -1,0 +1,1 @@
+CharacterTrait.register("spoonenyo:spoonmusic")

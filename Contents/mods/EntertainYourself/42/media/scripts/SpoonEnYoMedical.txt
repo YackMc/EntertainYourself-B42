@@ -1,0 +1,129 @@
+module SpoonEnYo
+{
+    craftRecipe EYODissectAFrog
+    {
+        icon = Frog,
+        time = 80,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction11,
+        OnCreate = EntertainYourself.DoctorOne,
+        inputs
+        {
+            item 1 [Base.Frog],
+            item 1 [1:Base.Thread],
+            item 1 [Base.Scalpel] mode:keep,
+            item 1 [Base.Needle] mode:keep,
+            item 1 tags[base:sharpknife] mode:keep,
+        }
+    }
+
+    craftRecipe EYODissectASmallAnimal
+    {
+        icon = Scalpel,
+        time = 120,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction12,
+        SkillRequired = Doctor:2,
+        OnCreate = EntertainYourself.DoctorTwo,
+        inputs
+        {
+            item 1 [Base.Smallanimalmeat;Base.Smallbirdmeat;Base.Rabbitmeat],
+            item 1 [2:Base.Thread],
+            item 1 [Base.Scalpel] mode:keep,
+            item 1 [Base.Needle] mode:keep,
+            item 1 tags[base:sharpknife] mode:keep,
+        }
+    }
+
+    craftRecipe EYODissectAZombie
+    {
+        icon = Scalpel,
+        time = 160,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction13,
+        SkillRequired = Doctor:3,
+        OnCreate = EntertainYourself.DoctorThree,
+        inputs
+        {
+            item 1 [Base.CorpseMale;Base.CorpseFemale],
+            item 1 [3:Base.Thread],
+            item 1 [Base.Needle] mode:keep,
+            item 1 [Base.Scalpel] mode:keep,
+            item 1 tags[base:sharpknife] mode:keep,
+        }
+    }
+
+    craftRecipe EYOCutYourRightHand
+    {
+        time = 11,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction7,
+        OnCreate = EntertainYourself.CutYourselfR,
+        inputs
+        {
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Base.RippedSheetsDirty,
+        }
+    }
+
+    craftRecipe EYOCutYourLeftHand
+    {
+        time = 11,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction7,
+        OnCreate = EntertainYourself.CutYourselfL,
+        inputs
+        {
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Base.RippedSheetsDirty,
+        }
+    }
+
+    craftRecipe EYOStabYourselfInTheBelly
+    {
+        time = 11,
+        category = Health,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction14,
+        OnCreate = EntertainYourself.StabYourself,
+        inputs
+        {
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Base.RippedSheetsDirty,
+        }
+    }
+
+    craftRecipe EYOPlayRussianRoulette
+    {
+        icon = Revolver_Long,
+        time = 2,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction15,
+        OnCreate = EntertainYourself.RussianRoulette,
+        inputs
+        {
+            item 1 [Base.Revolver_Long] mode:keep,
+            item 3 [Base.Bullets44] mode:destroy,
+            item 1 [Base.RippedSheets] mode:keep,
+        }
+    }
+
+}

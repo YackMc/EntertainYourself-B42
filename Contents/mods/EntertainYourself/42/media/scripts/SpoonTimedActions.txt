@@ -1,0 +1,392 @@
+module SpoonEnYo
+{
+    timedAction EYOAction1
+    {
+        actionAnim = VehicleWorkOnTire,
+        sound = RollDice,
+        soundTime = ACTION_START,
+        prop1 = Dice,
+    }
+
+    timedAction EYOAction2
+    {
+        actionAnim = Craft,
+        prop1 = Cube,
+    }
+
+    timedAction EYOAction3
+    {
+        actionAnim = Disassemble,
+        sound = MapOpen,
+        soundTime = ACTION_START,
+        prop1 = CardDeck,
+    }
+
+    timedAction EYOAction4
+    {
+        actionAnim = Craft,
+        prop1 = Yoyo,
+    }
+
+    timedAction EYOAction5
+    {
+        actionAnim = VehicleWorkOnTire,
+        prop1 = CheckerBoardReady,
+    }
+
+    timedAction EYOAction6
+    {
+        actionAnim = Craft,
+        prop1 = Magazine,
+    }
+
+    timedAction EYOAction7
+    {
+        actionAnim = Disassemble,
+    }
+
+    timedAction EYOAction8
+    {
+        actionAnim = Craft,
+        prop1 = PlasticCup,
+    }
+
+    timedAction EYOAction9
+    {
+        actionAnim = Read,
+        sound = MapOpen,
+        soundTime = ACTION_START,
+        prop1 = Magazine,
+    }
+
+    timedAction EYOAction10
+    {
+        actionAnim = Read,
+        sound = MapOpen,
+        soundTime = ACTION_START,
+        prop1 = Book,
+    }
+
+    timedAction EYOAction11
+    {
+        actionAnim = VehicleWorkOnTire,
+        prop1 = Scalpel,
+        prop2 = Frog,
+    }
+
+    timedAction EYOAction12
+    {
+        actionAnim = VehicleWorkOnTire,
+        prop1 = Scalpel,
+        prop2 = Smallanimalmeat,
+    }
+
+    timedAction EYOAction13
+    {
+        actionAnim = VehicleWorkOnTire,
+        prop1 = Scalpel,
+        prop2 = CorpseMale,
+    }
+
+    timedAction EYOAction14
+    {
+        actionAnim = Disassemble,
+        sound = scream1,
+        soundTime = ACTION_START,
+    }
+
+    timedAction EYOAction15
+    {
+        actionAnim = TakePills,
+        prop1 = Revolver_Long,
+    }
+
+    timedAction EYOAction16
+    {
+        actionAnim = Disassemble,
+        sound = LogAddToStack,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction17
+    {
+        actionAnim = Disassemble,
+        sound = LogAddToStack,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction18
+    {
+        actionAnim = Disassemble,
+        sound = LogAddToStack,
+        soundTime = ACTION_START,
+        prop1 = Hammer,
+    }
+
+    timedAction EYOAction19
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteA1,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction20
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteA2,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction21
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteA3,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction22
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteA4,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction23
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB1,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction24
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB2,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction25
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB3,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction26
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB4,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction27
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB5,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction28
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB6,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction29
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB7,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction30
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB8,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction31
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB9,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction32
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB10,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction33
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB11,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction34
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB12,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction35
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteB13,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction36
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoA1,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction37
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoA2,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction38
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoA3,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction39
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB1,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction40
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB2,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction41
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB3,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction42
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB4,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction43
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB5,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction44
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB6,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction45
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB7,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction46
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB8,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction47
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB9,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction48
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB10,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction49
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoB11,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+    timedAction EYOAction50
+    {
+        actionAnim = PlayingFlute,
+        sound = fluteP,
+        soundTime = ACTION_START,
+        prop1 = Flute,
+    }
+
+    timedAction EYOAction51
+    {
+        actionAnim = EmoteBanjo,
+        sound = banjoP,
+        soundTime = ACTION_START,
+        prop1 = Banjo,
+    }
+
+}

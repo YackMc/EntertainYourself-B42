@@ -1,0 +1,22 @@
+{
+    "Base.BanjoPick": "Banjo-Fingerpicks",
+    "Base.BanjoBroken": "Banjo ist kaputt",
+    "Base.Dice": "Würfel (1 gewürfelt)",
+    "Base.DiceTwo": "Würfel (2 gewürfelt)",
+    "Base.DiceThree": "Würfel (3 gewürfelt)",
+    "Base.DiceFour": "Würfel (4 gewürfelt)",
+    "Base.DiceFive": "Würfel (5 gewürfelt)",
+    "Base.DiceSix": "Würfel (6 gewürfelt)",
+    "Base.PlasticCup": "Plastikbecher",
+    "Base.Magazine": "Magazin",
+    "Base.Newspaper": "Zeitung",
+    "Base.MagazineOld": "Altes Magazin",
+    "Base.NewspaperOld": "Alte Zeitung",
+    "Base.BookOld": "Alte Buch",
+    "Base.MagazineCrossword1": "Seventeen Magazin",
+    "Base.MagazineCrossword2": "TIME Magazin",
+    "Base.MagazineCrossword3": "National Geographic Magazin",
+    "Base.MagazineWordsearch1": "Sports Illustrated Magazin",
+    "Base.MagazineWordsearch2": "Us Weekly Magazin",
+    "Base.MagazineWordsearch3": "American Rifleman Magazin"
+}

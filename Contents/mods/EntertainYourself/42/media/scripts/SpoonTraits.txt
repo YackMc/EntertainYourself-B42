@@ -1,0 +1,12 @@
+module Base
+{
+    character_trait_definition spoonenyo:spoonmusic
+    {
+        CharacterTrait = spoonenyo:spoonmusic,
+        Cost = 3,
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        UIName = UI_trait_SpoonMusic,
+        UIDescription = UI_trait_SpoonMusicdesc,
+    }
+}

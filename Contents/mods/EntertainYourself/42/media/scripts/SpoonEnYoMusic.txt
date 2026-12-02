@@ -1,0 +1,634 @@
+module SpoonEnYo
+{
+    craftRecipe EYOCraftAFlute
+    {
+        time = 100,
+        category = Carpentry,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction16,
+        SkillRequired = Woodwork:4,
+        inputs
+        {
+            item 1 [Base.Log],
+            item 1 [Base.Glue],
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 tags[base:hammer] mode:keep,
+        }
+        outputs
+        {
+            item 1 Base.Flute,
+        }
+    }
+
+    craftRecipe EYOCraftABanjo
+    {
+        time = 100,
+        category = Carpentry,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction17,
+        SkillRequired = Woodwork:6,
+        inputs
+        {
+            item 1 [Base.Log],
+            item 1 [Base.Glue],
+            item 5 [Base.Wire],
+            item 5 [Base.LeatherStrips],
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 tags[base:hammer] mode:keep,
+        }
+        outputs
+        {
+            item 1 Base.Banjo,
+        }
+    }
+
+    craftRecipe EYOCraftABanjoPick
+    {
+        time = 50,
+        category = Carpentry,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction18,
+        inputs
+        {
+            item 1 [Base.ScrapMetal],
+            item 1 tags[base:sharpknife] mode:keep,
+            item 1 tags[base:hammer] mode:keep,
+        }
+        outputs
+        {
+            item 1 SpoonEnYo.BanjoPick,
+        }
+    }
+
+    craftRecipe EYORepairABanjoString
+    {
+        time = 50,
+        category = Carpentry,
+        Tags = InHandCraft;CannotBeResearched,
+        timedAction = EYOAction17,
+        SkillRequired = Woodwork:2,
+        inputs
+        {
+            item 1 [SpoonEnYo.BanjoBroken],
+            item 1 [Base.Wire],
+            item 1 tags[base:sharpknife] mode:keep,
+        }
+        outputs
+        {
+            item 1 Base.Banjo,
+        }
+    }
+
+    item BanjoPick
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        ItemType = base:normal,
+        Icon	=	FoilHat,
+    }
+
+    item BanjoBroken
+    {
+        DisplayCategory = Instrument,
+        MaxRange	=	1.25,
+        WeaponSprite	=	Banjo,
+        MinAngle	=	0.75,
+        ItemType = base:weapon,
+        MinimumSwingTime	=	4,
+        KnockBackOnNoDeath	=	FALSE,
+        SwingAmountBeforeImpact	=	0.02,
+        Categories = base:smallblunt,
+        ConditionLowerChanceOneIn	=	2,
+        Weight	=	3,
+        SplatNumber	=	1,
+        PushBackMod	=	0.3,
+        SubCategory	=	Swinging,
+        ConditionMax	=	3,
+        MaxHitCount	=	3,
+        DoorDamage	=	5,
+        SwingAnim	=	Bat,
+        MinRange	=	0.61,
+        SwingTime	=	4,
+        KnockdownMod	=	2,
+        SplatBloodOnNoDeath	=	FALSE,
+        Icon	=	Banjo,
+        BreakSound  =   BanjoBreak,
+        DoorHitSound = BanjoHit,
+        HitSound = BanjoHit,
+        HitFloorSound = BanjoHit,
+        SwingSound = BanjoSwing,
+        TreeDamage  =   0,
+        CriticalChance	=	5,
+        CritDmgMultiplier = 2,
+        MinDamage	=	0.3,
+        MaxDamage	=	0.6,
+        BaseSpeed = 1.1,
+        TwoHandWeapon = TRUE,
+        AttachmentType = Guitar,
+    }
+
+    craftRecipe EYOPlayMelodyOfTheSun
+    {
+        icon = Flute,
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction19,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayDaysGone
+    {
+        icon = Flute,
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction20,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayHappySummerTimes
+    {
+        icon = Flute,
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction21,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayIndianDream
+    {
+        icon = Flute,
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction22,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayWhyAreWeHere
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction23,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayDearMama
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction24,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayComeBackPaul
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction25,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayOhJohnny
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction26,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayWaterCaveMelody
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction27,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlaySongOfTheBirds
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction28,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayPettyLove
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction29,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayWolfWontCry
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction30,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayMountainRiver
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction31,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayGoodToBeAlive
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction32,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayWinterAgony
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction33,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlaySilentNight
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction34,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayFavoriteSon
+    {
+        icon = Flute,
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction35,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.FluteStuff,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayMelodyOfTheNight
+    {
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction36,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayWindyBarn
+    {
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction37,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlaySouthernFuneral
+    {
+        time = 400,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction38,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayErwinsRumble
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction39,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlaySluttyDog
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction40,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayMoonCreek
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction41,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayAlphaRiders
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction42,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayAngryBlacksmith
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction43,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayBadOmen
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction44,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayHayHayHay
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction45,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayAppletreesAndCorn
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction46,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayRoadToHeaven
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction47,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayOhCarlos
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction48,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPlayNewRome
+    {
+        time = 200,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction49,
+        NeedToBeLearn = true,
+        OnCreate = EntertainYourself.BanjoStuff,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPracticeWithAFlute
+    {
+        icon = Flute,
+        time = 160,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction50,
+        OnCreate = EntertainYourself.LearnFlute,
+        inputs
+        {
+            item 1 [Base.Flute] mode:keep,
+        }
+    }
+
+    craftRecipe EYOPracticeWithABanjo
+    {
+        time = 160,
+        category = Misc,
+        Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
+        timedAction = EYOAction51,
+        OnCreate = EntertainYourself.LearnBanjo,
+        inputs
+        {
+            item 1 [Base.Banjo] mode:destroy,
+            item 1 [SpoonEnYo.BanjoPick] mode:keep,
+        }
+    }
+
+    item MusicNote1
+    {
+        DisplayCategory = SkillBook,
+        Weight	=	0.1,
+        ItemType = base:literature,
+        Icon	=	MagazineFish,
+        ReplaceOnUse = Base.FishingMag1,
+        StaticModel = Magazine,
+        WorldStaticModel = MagazineFish1Ground,
+    }
+
+}

@@ -1,0 +1,21 @@
+{
+    "Base.Dice": "ลูกเต๋า (แต้ม 1)",
+    "Base.DiceFive": "ลูกเต๋า (แต้ม 5)",
+    "Base.DiceFour": "ลูกเต๋า (แต้ม 4)",
+    "Base.DiceSix": "ลูกเต๋า (แต้ม 6)",
+    "Base.DiceThree": "ลูกเต๋า (แต้ม 3)",
+    "Base.DiceTwo": "ลูกเต๋า (แต้ม 2)",
+    "Base.PlasticCup": "แก้วกระดาษ",
+    "Base.Magazine": "นิตยสารเก่า",
+    "Base.Newspaper": "หนังสือพิมพ์เก่า",
+    "Base.MagazineCrossword1": "นิตยสาร Seventeen",
+    "Base.MagazineCrossword2": "นิตยสาร TIME",
+    "Base.MagazineCrossword3": "นิตยสาร National Geographic",
+    "Base.MagazineWordsearch1": "นิตยสาร Sports Illustrated",
+    "Base.MagazineWordsearch2": "นิตยสาร Us Weekly",
+    "Base.MagazineWordsearch3": "นิตยสาร American Rifleman",
+    "SpoonEnYo.CheckerBoardReady": "หมากฮอสพร้อมเบี้ย",
+    "SpoonEnYo.PlasticCupAlcohol": "แก้วกระดาษมีเหล้าดีกรีแรง",
+    "SpoonEnYo.PlasticCupAlcoholMix": "แก้วกระดาษมีเหล้าผสม",
+    "SpoonEnYo.SpoonBible": "คัมภีร์ไบเบิล"
+}

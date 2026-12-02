@@ -1,0 +1,205 @@
+module Base {
+
+	/************************ FLUTE ************************/
+
+    sound fluteP
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteP.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteA1
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteA1.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteA2
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteA2.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteA3
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteA3.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteA4
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteA4.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB1
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB1.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB2
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB2.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB3
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB3.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB4
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB4.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB5
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB5.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB6
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB6.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB7
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB7.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB8
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB8.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB9
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB9.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB10
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB10.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB11
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB11.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB12
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB12.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound fluteB13
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Flute/fluteB13.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	/************************ BANJO ************************/
+	
+	sound banjoP
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoP.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoA1
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoA1.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoA2
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoA2.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoA3
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoA3.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB1
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB1.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB2
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB2.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB3
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB3.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB4
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB4.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB5
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB5.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB6
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB6.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB7
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB7.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB8
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB8.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB9
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB9.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB10
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB10.ogg, distanceMax = 50, volume = 0.5, }
+    }
+	
+	sound banjoB11
+    {
+        category = SpoonEnYo, loop = true, is3D = true,
+        clip { file = media/sound/Banjo/banjoB11.ogg, distanceMax = 50, volume = 0.5, }
+    }
+
+}

@@ -1,0 +1,17 @@
+{
+    "Base.Dice": "Игральные кости (выпало 1)",
+    "Base.DiceTwo": "Игральные кости (выпало 2)",
+    "Base.DiceThree": "Игральные кости (выпало 3)",
+    "Base.DiceFour": "Игральные кости (выпало 4)",
+    "Base.DiceFive": "Игральные кости (выпало 5)",
+    "Base.DiceSix": "Игральные кости (выпало 6)",
+    "Base.PlasticCup": "Бумажный стаканчик",
+    "Base.Magazine": "Старый",
+    "Base.Newspaper": "Старая",
+    "Base.MagazineCrossword1": "Журнал Seventeen",
+    "Base.MagazineCrossword2": "Журнал TIME",
+    "Base.MagazineCrossword3": "Журнал National Geographic",
+    "Base.MagazineWordsearch1": "Спортивный иллюстрированный журнал",
+    "Base.MagazineWordsearch2": "Еженедельный журнал США",
+    "Base.MagazineWordsearch3": "Журнал американского стрелка"
+}
