@@ -5,7 +5,7 @@ module SpoonEnYo
         time = 100,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction16,
+        timedAction = SpoonEnYo.EYOAction16,
         SkillRequired = Woodwork:4,
         inputs
         {
@@ -25,7 +25,7 @@ module SpoonEnYo
         time = 100,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction17,
+        timedAction = SpoonEnYo.EYOAction17,
         SkillRequired = Woodwork:6,
         inputs
         {
@@ -47,7 +47,7 @@ module SpoonEnYo
         time = 50,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction18,
+        timedAction = SpoonEnYo.EYOAction18,
         inputs
         {
             item 1 [Base.ScrapMetal],
@@ -65,7 +65,7 @@ module SpoonEnYo
         time = 50,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction17,
+        timedAction = SpoonEnYo.EYOAction17,
         SkillRequired = Woodwork:2,
         inputs
         {
@@ -133,7 +133,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction19,
+        timedAction = SpoonEnYo.EYOAction19,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -148,7 +148,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction20,
+        timedAction = SpoonEnYo.EYOAction20,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -163,7 +163,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction21,
+        timedAction = SpoonEnYo.EYOAction21,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -178,7 +178,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction22,
+        timedAction = SpoonEnYo.EYOAction22,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -193,7 +193,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction23,
+        timedAction = SpoonEnYo.EYOAction23,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -208,7 +208,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction24,
+        timedAction = SpoonEnYo.EYOAction24,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -223,7 +223,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction25,
+        timedAction = SpoonEnYo.EYOAction25,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -238,7 +238,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction26,
+        timedAction = SpoonEnYo.EYOAction26,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -253,7 +253,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction27,
+        timedAction = SpoonEnYo.EYOAction27,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -268,7 +268,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction28,
+        timedAction = SpoonEnYo.EYOAction28,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -283,7 +283,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction29,
+        timedAction = SpoonEnYo.EYOAction29,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -298,7 +298,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction30,
+        timedAction = SpoonEnYo.EYOAction30,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -313,7 +313,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction31,
+        timedAction = SpoonEnYo.EYOAction31,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -328,7 +328,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction32,
+        timedAction = SpoonEnYo.EYOAction32,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -343,7 +343,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction33,
+        timedAction = SpoonEnYo.EYOAction33,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -358,7 +358,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction34,
+        timedAction = SpoonEnYo.EYOAction34,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -373,7 +373,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction35,
+        timedAction = SpoonEnYo.EYOAction35,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.FluteStuff,
         inputs
@@ -387,7 +387,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction36,
+        timedAction = SpoonEnYo.EYOAction36,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -402,7 +402,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction37,
+        timedAction = SpoonEnYo.EYOAction37,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -417,7 +417,7 @@ module SpoonEnYo
         time = 400,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction38,
+        timedAction = SpoonEnYo.EYOAction38,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -432,7 +432,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction39,
+        timedAction = SpoonEnYo.EYOAction39,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -447,7 +447,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction40,
+        timedAction = SpoonEnYo.EYOAction40,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -462,7 +462,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction41,
+        timedAction = SpoonEnYo.EYOAction41,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -477,7 +477,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction42,
+        timedAction = SpoonEnYo.EYOAction42,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -492,7 +492,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction43,
+        timedAction = SpoonEnYo.EYOAction43,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -507,7 +507,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction44,
+        timedAction = SpoonEnYo.EYOAction44,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -522,7 +522,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction45,
+        timedAction = SpoonEnYo.EYOAction45,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -537,7 +537,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction46,
+        timedAction = SpoonEnYo.EYOAction46,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -552,7 +552,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction47,
+        timedAction = SpoonEnYo.EYOAction47,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -567,7 +567,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction48,
+        timedAction = SpoonEnYo.EYOAction48,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -582,7 +582,7 @@ module SpoonEnYo
         time = 200,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction49,
+        timedAction = SpoonEnYo.EYOAction49,
         NeedToBeLearn = true,
         OnCreate = EntertainYourself.BanjoStuff,
         inputs
@@ -598,7 +598,7 @@ module SpoonEnYo
         time = 160,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction50,
+        timedAction = SpoonEnYo.EYOAction50,
         OnCreate = EntertainYourself.LearnFlute,
         inputs
         {
@@ -611,7 +611,7 @@ module SpoonEnYo
         time = 160,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction51,
+        timedAction = SpoonEnYo.EYOAction51,
         OnCreate = EntertainYourself.LearnBanjo,
         inputs
         {

@@ -4,7 +4,7 @@ module SpoonEnYo
     {
         actionAnim = VehicleWorkOnTire,
         sound = RollDice,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Dice,
     }
 
@@ -18,7 +18,7 @@ module SpoonEnYo
     {
         actionAnim = Disassemble,
         sound = MapOpen,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = CardDeck,
     }
 
@@ -55,7 +55,7 @@ module SpoonEnYo
     {
         actionAnim = Read,
         sound = MapOpen,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Magazine,
     }
 
@@ -63,7 +63,7 @@ module SpoonEnYo
     {
         actionAnim = Read,
         sound = MapOpen,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Book,
     }
 
@@ -92,7 +92,7 @@ module SpoonEnYo
     {
         actionAnim = Disassemble,
         sound = scream1,
-        soundTime = ACTION_START,
+        soundTime = action_start,
     }
 
     timedAction EYOAction15
@@ -105,7 +105,7 @@ module SpoonEnYo
     {
         actionAnim = Disassemble,
         sound = LogAddToStack,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -113,7 +113,7 @@ module SpoonEnYo
     {
         actionAnim = Disassemble,
         sound = LogAddToStack,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -121,7 +121,7 @@ module SpoonEnYo
     {
         actionAnim = Disassemble,
         sound = LogAddToStack,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Hammer,
     }
 
@@ -129,7 +129,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteA1,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -137,7 +137,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteA2,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -145,7 +145,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteA3,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -153,7 +153,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteA4,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -161,7 +161,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB1,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -169,7 +169,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB2,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -177,7 +177,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB3,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -185,7 +185,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB4,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -193,7 +193,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB5,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -201,7 +201,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB6,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -209,7 +209,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB7,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -217,7 +217,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB8,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -225,7 +225,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB9,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -233,7 +233,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB10,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -241,7 +241,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB11,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -249,7 +249,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB12,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -257,7 +257,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteB13,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -265,7 +265,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoA1,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -273,7 +273,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoA2,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -281,7 +281,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoA3,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -289,7 +289,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB1,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -297,7 +297,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB2,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -305,7 +305,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB3,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -313,7 +313,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB4,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -321,7 +321,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB5,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -329,7 +329,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB6,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -337,7 +337,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB7,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -345,7 +345,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB8,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -353,7 +353,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB9,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -361,7 +361,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB10,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -369,7 +369,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoB11,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 
@@ -377,7 +377,7 @@ module SpoonEnYo
     {
         actionAnim = PlayingFlute,
         sound = fluteP,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Flute,
     }
 
@@ -385,7 +385,7 @@ module SpoonEnYo
     {
         actionAnim = EmoteBanjo,
         sound = banjoP,
-        soundTime = ACTION_START,
+        soundTime = action_start,
         prop1 = Banjo,
     }
 

@@ -6,7 +6,7 @@ module SpoonEnYo
         time = 2,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction1,
+        timedAction = SpoonEnYo.EYOAction1,
         OnCreate = EntertainYourself.DiceGame,
         inputs
         {
@@ -21,7 +21,7 @@ module SpoonEnYo
         time = 80,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction2,
+        timedAction = SpoonEnYo.EYOAction2,
         OnCreate = EntertainYourself.CubeGame,
         inputs
         {
@@ -35,7 +35,7 @@ module SpoonEnYo
         time = 60,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction3,
+        timedAction = SpoonEnYo.EYOAction3,
         OnCreate = EntertainYourself.CardGame,
         inputs
         {
@@ -49,7 +49,7 @@ module SpoonEnYo
         time = 20,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched;CanBeDoneWhileWalking,
-        timedAction = EYOAction4,
+        timedAction = SpoonEnYo.EYOAction4,
         OnCreate = EntertainYourself.YoyoGame,
         inputs
         {
@@ -63,7 +63,7 @@ module SpoonEnYo
         time = 120,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction5,
+        timedAction = SpoonEnYo.EYOAction5,
         OnCreate = EntertainYourself.CheckersGame,
         inputs
         {
@@ -76,7 +76,7 @@ module SpoonEnYo
         time = 5,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction6,
+        timedAction = SpoonEnYo.EYOAction6,
         inputs
         {
             item 1 [Base.MagazineWordsearch3;Base.MagazineWordsearch2;Base.MagazineWordsearch1;Base.MagazineCrossword3;Base.MagazineCrossword2;Base.MagazineCrossword1],
@@ -92,7 +92,7 @@ module SpoonEnYo
         time = 50,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         SkillRequired = Woodwork:2,
         xpAward = Woodwork:5,
         inputs
@@ -112,7 +112,7 @@ module SpoonEnYo
         time = 30,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         SkillRequired = Woodwork:1,
         xpAward = Woodwork:5,
         inputs
@@ -132,7 +132,7 @@ module SpoonEnYo
         time = 30,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         inputs
         {
             item 1 [Base.MechanicMag1;Base.MechanicMag2;Base.MechanicMag3;Base.FarmingMag1;Base.FishingMag1;Base.HuntingMag1;Base.HuntingMag2;Base.HuntingMag3;Base.HerbalistMag;Base.MetalworkMag1;Base.MetalworkMag2;Base.MetalworkMag3;Base.MetalworkMag4;Base.SmithingMag1;Base.SmithingMag2;Base.SmithingMag3;Base.SmithingMag4;Base.CookingMag1;Base.CookingMag2;Base.ElectronicsMag1;Base.ElectronicsMag2;Base.ElectronicsMag3;Base.ElectronicsMag4;Base.ElectronicsMag5;Base.EngineerMagazine1;Base.EngineerMagazine2;Base.Magazine;Base.TVMagazine;Base.HottieZ;Base.Newspaper;Base.ComicBook;Base.MagazineCrossword1;Base.MagazineCrossword2;Base.MagazineCrossword3;Base.MagazineWordsearch1;Base.MagazineWordsearch2;Base.MagazineWordsearch3],
@@ -148,7 +148,7 @@ module SpoonEnYo
         time = 30,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         SkillRequired = Woodwork:1,
         xpAward = Woodwork:5,
         inputs
@@ -168,7 +168,7 @@ module SpoonEnYo
         time = 30,
         category = Carpentry,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         SkillRequired = Woodwork:1,
         xpAward = Woodwork:5,
         inputs
@@ -233,7 +233,7 @@ module SpoonEnYo
         time = 5,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction8,
+        timedAction = SpoonEnYo.EYOAction8,
         inputs
         {
             item 1 [Base.PlasticCup] mode:destroy,
@@ -251,7 +251,7 @@ module SpoonEnYo
         time = 5,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction8,
+        timedAction = SpoonEnYo.EYOAction8,
         inputs
         {
             item 1 [Base.PlasticCup] mode:destroy,
@@ -322,7 +322,7 @@ module SpoonEnYo
         time = 120,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction9,
+        timedAction = SpoonEnYo.EYOAction9,
         OnCreate = EntertainYourself.RandomLearning,
         inputs
         {
@@ -336,7 +336,7 @@ module SpoonEnYo
         time = 120,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction10,
+        timedAction = SpoonEnYo.EYOAction10,
         OnCreate = EntertainYourself.StudyScripture,
         inputs
         {

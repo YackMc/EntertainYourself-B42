@@ -6,7 +6,7 @@ module SpoonEnYo
         time = 80,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction11,
+        timedAction = SpoonEnYo.EYOAction11,
         OnCreate = EntertainYourself.DoctorOne,
         inputs
         {
@@ -24,7 +24,7 @@ module SpoonEnYo
         time = 120,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction12,
+        timedAction = SpoonEnYo.EYOAction12,
         SkillRequired = Doctor:2,
         OnCreate = EntertainYourself.DoctorTwo,
         inputs
@@ -43,7 +43,7 @@ module SpoonEnYo
         time = 160,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction13,
+        timedAction = SpoonEnYo.EYOAction13,
         SkillRequired = Doctor:3,
         OnCreate = EntertainYourself.DoctorThree,
         inputs
@@ -61,7 +61,7 @@ module SpoonEnYo
         time = 11,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         OnCreate = EntertainYourself.CutYourselfR,
         inputs
         {
@@ -79,7 +79,7 @@ module SpoonEnYo
         time = 11,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction7,
+        timedAction = SpoonEnYo.EYOAction7,
         OnCreate = EntertainYourself.CutYourselfL,
         inputs
         {
@@ -97,7 +97,7 @@ module SpoonEnYo
         time = 11,
         category = Health,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction14,
+        timedAction = SpoonEnYo.EYOAction14,
         OnCreate = EntertainYourself.StabYourself,
         inputs
         {
@@ -116,7 +116,7 @@ module SpoonEnYo
         time = 2,
         category = Misc,
         Tags = InHandCraft;CannotBeResearched,
-        timedAction = EYOAction15,
+        timedAction = SpoonEnYo.EYOAction15,
         OnCreate = EntertainYourself.RussianRoulette,
         inputs
         {
