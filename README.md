@@ -17,7 +17,7 @@ The port retains the original custom item IDs and most of the original activity 
 
 The port was checked against the community vanilla Lua snapshot tagged in its commit history as Build 42.22. Lua syntax, recipe and asset references, JSON translations, and animation XML passed static checks. Mocked server and client checks covered dice placement, crafting mood effects, Bible ownership, quote rate limiting, and presentation dispatch.
 
-Live server startup, in-game crafting, and synchronization with two clients still need verification on 42.22. Run these checks again on 42.23 before promoting it to your main server.
+Server and client logs confirm dedicated server startup and a successful client join with the mod loaded on 42.22.2. In-game crafting and synchronization with two clients still need verification. Run these checks again on 42.23 before promoting it to your main server.
 
 - Connect two clients and check that handcraft recipes and the Musical Hearing trait appear.
 - Roll dice and have the second client pick up the result. Confirm that one roll produces one item and that both clients see the result.
